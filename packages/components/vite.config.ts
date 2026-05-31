@@ -15,6 +15,7 @@ export default defineConfig({
     rollupOptions: {
       external: ['vue', '@vue3-library/utils'],
       output: {
+        exports: 'named',
         globals: {
           vue: 'Vue'
         }

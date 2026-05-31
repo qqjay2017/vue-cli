@@ -5,7 +5,16 @@
     "declarationMap": true,
     "emitDeclarationOnly": true,
     "outDir": "dist",
-    "noEmit": false
+    "noEmit": false,
+    "rootDir": "src",
+    "paths": {
+      "@vue3-library/utils": [
+        "packages/utils/dist/index.d.ts"
+      ]
+    }
   },
-  "exclude": ["src/**/*.test.ts", "dist"]
+  "exclude": [
+    "src/**/*.test.ts",
+    "dist"
+  ]
 }

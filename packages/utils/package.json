@@ -18,7 +18,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "vue-tsc --declaration --emitDeclarationOnly -p tsconfig.build.json && vite build",
+    "build": "vite build && vue-tsc --declaration --emitDeclarationOnly -p tsconfig.build.json",
     "typecheck": "vue-tsc --noEmit -p tsconfig.json",
     "test": "vitest run --passWithNoTests"
   }

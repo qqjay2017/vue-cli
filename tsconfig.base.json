@@ -4,7 +4,11 @@
     "useDefineForClassFields": true,
     "module": "ESNext",
     "moduleResolution": "Bundler",
-    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "lib": [
+      "ES2020",
+      "DOM",
+      "DOM.Iterable"
+    ],
     "strict": true,
     "jsx": "preserve",
     "resolveJsonModule": true,
@@ -13,11 +17,18 @@
     "allowSyntheticDefaultImports": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "baseUrl": ".",
     "paths": {
-      "@vue3-library/utils": ["packages/utils/src"],
-      "@vue3-library/hooks": ["packages/hooks/src"],
-      "@vue3-library/components": ["packages/components/src"]
-    }
+      "@vue3-library/utils": [
+        "packages/utils/src"
+      ],
+      "@vue3-library/hooks": [
+        "packages/hooks/src"
+      ],
+      "@vue3-library/components": [
+        "packages/components/src"
+      ]
+    },
+    "baseUrl": ".",
+    "ignoreDeprecations": "6.0"
   }
 }
